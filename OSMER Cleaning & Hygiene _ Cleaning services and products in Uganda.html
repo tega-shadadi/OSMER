@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OSMER Cleaning &amp; Hygiene | Cleaning services and products in Uganda</title>
+<meta name="claude:search" content="A website for OSMER Cleaning and Hygiene in Uganda. Visitors browse cleaning services and soaps and detergents, send quotation or product enquiries by WhatsApp or email, and drag a wipe slider across a dusty panel.">
+<meta name="description" content="Home, office and post-construction cleaning in Uganda, plus liquid soaps, detergents and wholesale hygiene supplies.">
+
+<style>
+@font-face{font-family:NeoDIN;src:local("NeoDIN"),url("fonts/NeoDIN.woff2") format("woff2");font-display:swap}
+:root{color-scheme:light;--bg:#fbfcfa;--fg:#14251e;--mute:#516159;--green:#12533b;--on:#fff;--tint:#e3efe9;--soil:#a8442a;--line:#cbd8d1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1c17;--fg:#e8f1ec;--mute:#a6b9af;--green:#8fd1b0;--on:#0c1a14;--tint:#18302600;--soil:#e0876a;--line:#2c443a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1c17;--fg:#e8f1ec;--mute:#a6b9af;--green:#8fd1b0;--on:#0c1a14;--tint:#183026;--soil:#e0876a;--line:#2c443a}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 NeoDIN,system-ui,sans-serif}
+.w{max-width:1080px;margin:auto;padding:0 20px}
+a{color:var(--green)}
+header .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding-top:16px;padding-bottom:16px}
+.logo{font-size:28px;font-weight:800;text-decoration:none;line-height:1}
+.logo small{display:block;font-size:12px;font-weight:400;color:var(--mute)}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:var(--fg);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
+nav a[aria-current]{border-color:var(--soil)}
+h1{font-size:clamp(2.2rem,6vw,4.2rem);line-height:1.05;margin:0 0 20px;max-width:13em}
+h2{font-size:1.9rem;line-height:1.15;margin:0 0 16px}
+h3{margin:0 0 4px;font-size:1.2rem}
+p{margin:0 0 14px;max-width:62ch}
+section{padding:44px 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:36px;align-items:start}
+.btn{display:inline-block;font:inherit;font-weight:700;background:var(--green);color:var(--on);border:2px solid var(--green);border-radius:4px;padding:11px 20px;text-decoration:none;cursor:pointer;margin:0 8px 8px 0}
+.alt{background:transparent;color:var(--green)}
+.band{background:var(--tint)}
+dl{margin:0}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:4px 32px;padding:18px 0;border-top:1px solid var(--line)}
+.row p{margin:0;color:var(--mute)}
+.wipe{position:relative;height:340px;border-radius:6px;overflow:hidden;background:repeating-linear-gradient(90deg,transparent 0 79px,var(--line) 79px 80px),repeating-linear-gradient(transparent 0 79px,var(--line) 79px 80px),var(--tint)}
+.dust{position:absolute;inset:0;background:radial-gradient(#6b2414 1px,transparent 2px) 0 0/13px 11px,radial-gradient(#d08a63 2px,transparent 3px) 4px 7px/29px 31px,#a8553a;clip-path:inset(0 0 0 var(--x,55%))}
+.wipe input{position:absolute;left:0;bottom:14px;width:100%;accent-color:#12533b}
+form{display:grid;gap:12px}
+label{display:grid;gap:4px;font-weight:700}
+input,select,textarea{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--mute);border-radius:4px;padding:10px;width:100%}
+:focus-visible{outline:3px solid var(--soil);outline-offset:2px}
+footer{border-top:4px solid var(--green);padding:28px 0 90px;color:var(--mute)}
+.wa{position:fixed;right:16px;bottom:16px;margin-bottom:env(safe-area-inset-bottom,0px)}
+[data-page]{display:none}[data-page].on{display:block}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="logo" href="#home">OSMER<small>Cleaning &amp; Hygiene</small></a>
+<nav><a href="#home">Home</a><a href="#services">Cleaning</a><a href="#products">Products</a><a href="#business">For business</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main>
+<div data-page="home">
+<section class="w two">
+<div><h1>A cleaner environment starts here.</h1>
+<p>We clean homes and offices, and we make the soaps and detergents to keep them that way.</p>
+<a class="btn" href="#services">Book a cleaning</a><a class="btn alt" href="#products">Shop our products</a></div>
+<div><div class="wipe" id="wipe"><div class="dust"></div><input type="range" id="range" value="55" aria-label="Wipe the dust off the floor"></div>
+<p>Just finished building? Drag to wipe away the red dust.</p></div>
+</section>
+<section class="band"><div class="w"><h2>What do you need today?</h2>
+<div class="row"><h3><a href="#services">Someone to clean</a></h3><p>Homes, offices, move-ins and sites after the builders leave.</p></div>
+<div class="row"><h3><a href="#products">Soap and detergent</a></h3><p>For your household, shop or institution.</p></div>
+<div class="row"><h3><a href="#business">A regular contract</a></h3><p>Janitorial teams and scheduled hygiene supplies.</p></div>
+</div></section>
+</div>
+
+<div data-page="services">
+<section class="w two"><div><h2>Cleaning services</h2>
+<div class="row"><h3>Home cleaning</h3><p>Floors, kitchen, bathrooms and dusting, once or on a schedule.</p></div>
+<div class="row"><h3>Office cleaning</h3><p>Desks, washrooms and shared areas, around your working hours.</p></div>
+<div class="row"><h3>Post-construction</h3><p>Cement, paint spots and fine dust removed before you move in.</p></div>
+<div class="row"><h3>Deep cleaning</h3><p>Grease, grout, upholstery and the corners routine cleaning misses.</p></div>
+<div class="row"><h3>Move-in and move-out</h3><p>An empty property cleaned ready for handover.</p></div></div>
+<form data-kind="Cleaning quotation request"><h2>Request a cleaning quote</h2>
+<label>Your name<input name="Name" required></label>
+<label>Phone<input name="Phone" type="tel" required></label>
+<label>Service<select name="Service"><option>Home cleaning</option><option>Office cleaning</option><option>Post-construction cleaning</option><option>Deep cleaning</option><option>Move-in or move-out cleaning</option></select></label>
+<label>Area or neighbourhood<input name="Location" required></label>
+<label>Preferred date<input name="Date" type="date"></label>
+<label>Size and anything we should know<textarea name="Details" rows="3"></textarea></label>
+<div><button class="btn" value="wa">Send on WhatsApp</button><button class="btn alt" value="mail">Send by email</button></div></form>
+</section></div>
+
+<div data-page="products">
+<section class="w two"><div><h2>Hygiene products</h2><p>Ask us for current sizes and prices.</p><div id="catalogue"></div></div>
+<form data-kind="Product enquiry"><h2>Order or ask about products</h2>
+<label>Your name<input name="Name" required></label>
+<label>Phone<input name="Phone" type="tel" required></label>
+<label>Product<select name="Product" id="product"></select></label>
+<label>Quantity and size<input name="Quantity" required></label>
+<label>Buying for<select name="Buyer"><option>Home</option><option>Shop or wholesale</option><option>Institution</option></select></label>
+<label>Delivery area<input name="Location"></label>
+<div><button class="btn" value="wa">Send on WhatsApp</button><button class="btn alt" value="mail">Send by email</button></div></form>
+</section></div>
+
+<div data-page="business">
+<section class="w two"><div><h2>For businesses and institutions</h2>
+<div class="row"><h3>Cleaning contracts</h3><p>Daily, weekly or monthly visits with an agreed checklist.</p></div>
+<div class="row"><h3>Janitorial management</h3><p>We staff and supervise your cleaning team.</p></div>
+<div class="row"><h3>Wholesale</h3><p>Soaps, detergents and chemicals in bulk.</p></div>
+<div class="row"><h3>Supply contracts</h3><p>Scheduled deliveries so you don’t run out.</p></div></div>
+<form data-kind="Business contract enquiry"><h2>Tell us about your premises</h2>
+<label>Organisation<input name="Organisation" required></label>
+<label>Contact person<input name="Name" required></label>
+<label>Phone<input name="Phone" type="tel" required></label>
+<label>What you need<textarea name="Details" rows="4" required></textarea></label>
+<div><button class="btn" value="wa">Send on WhatsApp</button><button class="btn alt" value="mail">Send by email</button></div></form>
+</section></div>
+
+<div data-page="about">
+<section class="w"><h1>Cleaning, and what we clean with.</h1>
+<p>OSMER is a Ugandan cleaning and hygiene company with three sides: cleaning services, hygiene products and business solutions.</p>
+<p>Our aim is simple. Arrive when we said we would, do the job properly and leave the place healthier than we found it.</p>
+<h2>Work with us</h2><p>Careful, reliable and want to clean professionally? <a href="#contact">Send us a message</a> with your name, area and experience.</p></section></div>
+
+<div data-page="contact">
+<section class="w two"><div><h2>Contact us</h2><p id="details"></p><p><a target="_blank" rel="noopener" id="map">Find us on Google Maps</a></p></div>
+<form data-kind="General message"><label>Your name<input name="Name" required></label>
+<label>Phone<input name="Phone" type="tel" required></label>
+<label>Message<textarea name="Message" rows="4" required></textarea></label>
+<div><button class="btn" value="wa">Send on WhatsApp</button><button class="btn alt" value="mail">Send by email</button></div></form>
+</section></div>
+</main>
+
+<footer><div class="w">OSMER Cleaning &amp; Hygiene. A cleaner space, a healthier environment.</div></footer>
+<a class="btn wa" id="wa" target="_blank" rel="noopener">WhatsApp us</a>
+
+<script>
+// Replace these four with OSMER's real details
+const OSMER = {whatsapp:"256700000000", phone:"+256 700 000 000", email:"info@example.com", address:"Kampala, Uganda"};
+
+const products = [
+  ["Liquid soap","Handwashing at home, in offices and washrooms."],
+  ["Laundry detergent","Everyday washing of clothes and linen."],
+  ["Bar soap","Laundry and general household washing."],
+  ["Dishwashing liquid","Cuts grease on plates, pans and cutlery."],
+  ["Other cleaning chemicals","Floor, toilet and surface cleaners. Ask for the list."]
+];
+const $ = s => document.querySelector(s), all = s => document.querySelectorAll(s);
+products.forEach(([name,use]) => {
+  $("#catalogue").insertAdjacentHTML("beforeend", `<div class="row"><h3>${name}</h3><p>${use}</p></div>`);
+  $("#product").add(new Option(name));
+});
+
+const waLink = text => `https://wa.me/${OSMER.whatsapp}?text=${encodeURIComponent(text)}`;
+$("#wa").href = waLink("Hello OSMER, I would like to make an enquiry.");
+$("#details").textContent = `${OSMER.address}. Phone ${OSMER.phone}. Email ${OSMER.email}.`;
+$("#map").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("OSMER " + OSMER.address);
+
+all("form").forEach(form => form.addEventListener("submit", e => {
+  e.preventDefault();
+  const lines = [...new FormData(form)].filter(([,v]) => v).map(([k,v]) => `${k}: ${v}`);
+  const text = [form.dataset.kind, ...lines].join("\n");
+  // Counts the enquiry once Google Analytics is added
+  if (window.gtag) gtag("event", "generate_lead", {form_name: form.dataset.kind});
+  if (e.submitter?.value === "mail")
+    location.href = `mailto:${OSMER.email}?subject=${encodeURIComponent(form.dataset.kind)}&body=${encodeURIComponent(text)}`;
+  else window.open(waLink(text), "_blank", "noopener");
+}));
+
+$("#range").addEventListener("input", e => $("#wipe").style.setProperty("--x", e.target.value + "%"));
+
+function show() {
+  const id = location.hash.slice(1);
+  const page = $(`[data-page="${CSS.escape(id)}"]`) ? id : "home";
+  all("[data-page]").forEach(p => p.classList.toggle("on", p.dataset.page === page));
+  all("nav a").forEach(a => a.hash === "#" + page ? a.setAttribute("aria-current","page") : a.removeAttribute("aria-current"));
+  scrollTo(0,0);
+}
+addEventListener("hashchange", show);
+show();
+</script>
+</body>
+</html>
